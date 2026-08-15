@@ -8,7 +8,7 @@
   <a href="https://linkedin.com/in/echchiri">
     <img src="https://img.shields.io/badge/Connect_on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:echchiriadnane@gmail.com">
+  <a href="mailto:">
     <img src="https://img.shields.io/badge/Send_an-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://discord.gg/5YW3WHvx">
